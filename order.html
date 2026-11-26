@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="form-section">
+
+    <h1>Customer Registration Form</h1>
+    <p>Please enter your details and select your dishes.</p>
+
+    <form id="orderForm">
+
+        <h2>Customer Details</h2>
+
+        <label>Enter Your Name:</label>
+        <input type="text" name="customerName"
+               placeholder="Enter your full name" required>
+
+        <label>Enter Your Phone Number:</label>
+        <input type="tel" name="phone"
+               placeholder="Enter phone number"
+               pattern="[0-9]{10}" required>
+
+        <label>Enter Your Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email">
+
+        <label>Preferred Pickup Time:</label>
+        <input type="time" name="pickupTime" required>
+
+        <h2>Select Your Dishes</h2>
+
+        <div class="dish-box">
+            <h3>Dish 1</h3>
+
+            <label>Enter Dish Name:</label>
+            <input type="text" name="dish1"
+                   placeholder="Enter dish name">
+
+            <label>Enter Quantity:</label>
+            <input type="number" name="quantity1"
+                   min="1" placeholder="Enter quantity">
+
+            <label>Any Dietary Restriction?</label>
+            <select name="restriction1">
+                <option value="">Select restriction</option>
+                <option>None</option>
+                <option>No Onion</option>
+                <option>No Garlic</option>
+                <option>Less Spicy</option>
+                <option>No Dairy</option>
+                <option>Other</option>
+            </select>
+
+            <label>Special Instructions:</label>
+            <textarea name="instructions1"
+                      placeholder="Enter any special request"></textarea>
+        </div>
+
+        <div class="dish-box">
+            <h3>Dish 2</h3>
+
+            <label>Enter Dish Name:</label>
+            <input type="text" name="dish2"
+                   placeholder="Enter dish name">
+
+            <label>Enter Quantity:</label>
+            <input type="number" name="quantity2"
+                   min="1" placeholder="Enter quantity">
+
+            <label>Any Dietary Restriction?</label>
+            <select name="restriction2">
+                <option value="">Select restriction</option>
+                <option>None</option>
+                <option>No Onion</option>
+                <option>No Garlic</option>
+                <option>Less Spicy</option>
+                <option>No Dairy</option>
+                <option>Other</option>
+            </select>
+
+            <label>Special Instructions:</label>
+            <textarea name="instructions2"
+                      placeholder="Enter any special request"></textarea>
+        </div>
+
+        <div class="dish-box">
+            <h3>Dish 3</h3>
+
+            <label>Enter Dish Name:</label>
+            <input type="text" name="dish3"
+                   placeholder="Enter dish name">
+
+            <label>Enter Quantity:</label>
+            <input type="number" name="quantity3"
+                   min="1" placeholder="Enter quantity">
+
+            <label>Any Dietary Restriction?</label>
+            <select name="restriction3">
+                <option value="">Select restriction</option>
+                <option>None</option>
+                <option>No Onion</option>
+                <option>No Garlic</option>
+                <option>Less Spicy</option>
+                <option>No Dairy</option>
+                <option>Other</option>
+            </select>
+
+            <label>Special Instructions:</label>
+            <textarea name="instructions3"
+                      placeholder="Enter any special request"></textarea>
+        </div>
+
+        
